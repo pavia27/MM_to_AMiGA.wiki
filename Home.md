@@ -11,6 +11,8 @@ In both cases this will store a function MM_to_amiga()
 MM_to_AMiGA is a computer guided function. That is all you need to do is run MM_to_amiga() and you will be prompted with the following questions:
 
 `Enter the location of the folder: (Provide a full path to the folder that contains MicrobeMeter runs that are all the same length)`
+
 `Enter the number of rows/readings: (Provide a numeric value corresponding to the number of readings taken by the MicrobeMeter)`
+
 `Enter the name of the outputfile: (Provide the name and location for the output file)`
 
